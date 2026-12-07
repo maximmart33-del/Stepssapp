@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_deep">#060B14</color>
+    <color name="card_dark">#0E1726</color>
+    <color name="card_light">#132035</color>
+    <color name="border_blue">#1E324D</color>
+    <color name="cyan_glow">#00D2FF</color>
+    <color name="cyan_bright">#38E8FF</color>
+    <color name="blue_accent">#0077FF</color>
+    <color name="emerald">#34D399</color>
+    <color name="flame_orange">#FF7A00</color>
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BlueSteps" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/bg_deep</item>
+        <item name="android:statusBarColor">@color/bg_deep</item>
+        <item name="android:navigationBarColor">#0A111E</item>
+        <item name="colorPrimary">@color/cyan_glow</item>
+        <item name="colorAccent">@color/cyan_bright</item>
+    </style>
+</resources>
